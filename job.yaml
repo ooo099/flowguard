@@ -1,0 +1,33 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  generateName: flowguard-
+spec:
+  backoffLimit: 0
+  ttlSecondsAfterFinished: 1200
+  template:
+    metadata:
+      labels:
+        app: flowguard
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "9095"
+    spec:
+      restartPolicy: Never
+      automountServiceAccountToken: false
+      containers:
+        - name: lab
+          image: flowguard:lab
+          imagePullPolicy: Never
+          args: ["-scenario","method","-policy","method","-metrics",":9095"]
+          ports:
+            - { name: metrics, containerPort: 9095 }
+          resources:
+            requests: { cpu: 200m, memory: 64Mi }
+            limits: { cpu: "2", memory: 256Mi }
+          securityContext:
+            readOnlyRootFilesystem: true
+            allowPrivilegeEscalation: false
+            runAsNonRoot: true
+            capabilities:
+              drop: ["ALL"]

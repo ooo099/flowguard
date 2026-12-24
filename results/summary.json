@@ -1,0 +1,126 @@
+{
+  "ewma": {
+    "rounds": 10,
+    "bad": 148,
+    "total": 17500,
+    "bad_pct": 0.85,
+    "min_median_max": [
+      0.63,
+      0.83,
+      1.2
+    ],
+    "stats_replica2": 57,
+    "stats_total": 10000,
+    "share": 0.57,
+    "detect_seconds": [],
+    "restore_seconds": []
+  },
+  "method": {
+    "rounds": 10,
+    "bad": 564,
+    "total": 17500,
+    "bad_pct": 3.22,
+    "min_median_max": [
+      3.09,
+      3.17,
+      3.49
+    ],
+    "stats_replica2": 3846,
+    "stats_total": 10000,
+    "share": 38.46,
+    "detect_seconds": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "restore_seconds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  "node": {
+    "rounds": 10,
+    "bad": 567,
+    "total": 17500,
+    "bad_pct": 3.24,
+    "min_median_max": [
+      3.14,
+      3.2,
+      3.49
+    ],
+    "stats_replica2": 100,
+    "stats_total": 10000,
+    "share": 1.0,
+    "detect_seconds": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "restore_seconds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  "p2c": {
+    "rounds": 10,
+    "bad": 1551,
+    "total": 17500,
+    "bad_pct": 8.86,
+    "min_median_max": [
+      8.57,
+      8.86,
+      9.09
+    ],
+    "stats_replica2": 887,
+    "stats_total": 10000,
+    "share": 8.87,
+    "detect_seconds": [],
+    "restore_seconds": []
+  },
+  "rr": {
+    "rounds": 10,
+    "bad": 5851,
+    "total": 17500,
+    "bad_pct": 33.43,
+    "min_median_max": [
+      32.51,
+      33.57,
+      33.94
+    ],
+    "stats_replica2": 3325,
+    "stats_total": 10000,
+    "share": 33.25,
+    "detect_seconds": [],
+    "restore_seconds": []
+  }
+}

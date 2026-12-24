@@ -1,0 +1,7 @@
+/flowguard
+.DS_Store
+__pycache__/
+*.test
+*.out
+.env
+/rerun/

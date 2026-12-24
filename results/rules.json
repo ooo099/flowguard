@@ -1,0 +1,32 @@
+[
+  {
+    "expected": "healthy",
+    "actual": "healthy",
+    "count": 1
+  },
+  {
+    "expected": "method",
+    "actual": "method",
+    "count": 55
+  },
+  {
+    "expected": "method",
+    "actual": "node",
+    "count": 1
+  },
+  {
+    "expected": "missing",
+    "actual": "missing",
+    "count": 1
+  },
+  {
+    "expected": "node",
+    "actual": "node",
+    "count": 1
+  },
+  {
+    "expected": "shared",
+    "actual": "shared",
+    "count": 1
+  }
+]
